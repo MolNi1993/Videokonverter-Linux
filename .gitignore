@@ -1,0 +1,21 @@
+# Dependencies and build output
+node_modules/
+dist/
+vendor/
+native/bin/
+
+# Logs and test output
+*.log
+logs/
+debug_*.txt
+vk-tests/
+
+# Desktop / editor
+.directory
+.Trash-*/
+.DS_Store
+Thumbs.db
+*~
+*.swp
+.vscode/
+.idea/

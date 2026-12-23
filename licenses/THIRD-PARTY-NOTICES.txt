@@ -1,0 +1,39 @@
+Videokonverter for Linux – version 8.0.0
+© 2026 Videokonverter-Projekt
+
+License notices
+===============
+
+Videokonverter is provided under the GNU General Public License v3 or later
+(GPL-3.0-or-later), without any warranty. Source code:
+https://github.com/MolNi1993/Videokonverter-Linux
+
+Bundled third-party components:
+
+1. FFmpeg n9.1-7-gb19b76de55 (build "linux64-gpl-shared" by BtbN)
+   License: GNU GPL version 3 (FFmpeg-LICENSE-GPLv3.txt).
+   Source code: https://github.com/FFmpeg/FFmpeg/tree/b19b76de55
+   Build scripts with the sources of all contained libraries:
+   https://github.com/BtbN/FFmpeg-Builds (tag autobuild-2026-11-30-12-45)
+   Contains x264, x265, SVT-AV1, libaom, rav1e, libvpx, libopus, libvorbis,
+   LAME, liboapv (APV), NVENC/NVDEC headers, AMF headers, Intel VPL and others.
+
+2. Fraunhofer FDK AAC 2.0.3 (https://github.com/mstorsjo/fdk-aac)
+   License: "Software License for The Fraunhofer FDK AAC Codec Library
+   for Android" (Fraunhofer-FDK-AAC-NOTICE.txt). Used only by the separate
+   helper program heaacenc for HE-AAC. heaacenc itself is under the MIT
+   license (heaacenc-MIT.txt). No patent rights are granted.
+
+3. Electron 44 / Chromium - MIT license and Chromium licenses
+   (LICENSE.electron.txt and LICENSES.chromium.html in the program folder).
+
+4. Barlow typeface - SIL Open Font License 1.1 (Barlow-OFL.txt).
+
+5. QR code generation: qrcode-generator (Kazuhiko Arase) - MIT license
+   (qrcode-generator-MIT.txt).
+
+The drivers for hardware encoding (NVIDIA, Mesa, Intel) belong to the
+distribution and are not part of this program.
+
+After installation, the full license texts are in the folder
+"resources/licenses" of the program directory.

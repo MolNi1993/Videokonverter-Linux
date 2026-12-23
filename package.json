@@ -1,0 +1,25 @@
+{
+  "name": "videokonverter",
+  "productName": "Videokonverter",
+  "version": "8.0.0",
+  "description": "Offline video and audio converter with a video editor, hardware acceleration and optional remote access from an Android phone",
+  "main": "src/main/main.js",
+  "desktopName": "videokonverter.desktop",
+  "author": "Videokonverter-Projekt",
+  "homepage": "https://github.com/MolNi1993/Videokonverter-Linux",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/fetch-ffmpeg.js && bash native/build.sh",
+    "start": "electron .",
+    "test": "node test/run-tests.js",
+    "dist": "node scripts/build-linux.js"
+  },
+  "devDependencies": {
+    "electron": "^44.13.3",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}
